@@ -933,7 +933,7 @@ SHORT_SEASONS = {
     1995: {
         'tag': 'lockout 48g',
         'category': 'labor',
-        'note': "The 1994-95 season was shortened to 48 games by a lockout that ran from October 1994 to January 1995.",
+        'note': "The 1994-95 season was shortened to 48 games by a lockout that ran from October 1994 to January 1995",
     },
     2005: {
         'tag': 'CANCELLED',
@@ -943,17 +943,17 @@ SHORT_SEASONS = {
     2013: {
         'tag': 'lockout 48g',
         'category': 'labor',
-        'note': "The 2012-13 season was shortened to 48 games by a lockout that ran from September 2012 to January 2013.",
+        'note': "The 2012-13 season was shortened to 48 games by a lockout that ran from September 2012 to January 2013",
     },
     2020: {
         'tag': 'COVID 70g',
         'category': 'covid',
-        'note': "The 2019-20 regular season was halted in March 2020 with ~70 games played per team; playoffs played in single-site bubbles in Toronto and Edmonton in August-September 2020.",
+        'note': "The 2019-20 regular season was halted in March 2020 with ~70 games played per team; playoffs played in single-site bubbles in Toronto and Edmonton in August-September 2020",
     },
     2021: {
         'tag': 'COVID 56g',
         'category': 'covid',
-        'note': "The 2020-21 season was shortened to 56 games with realigned divisions including the all-Canadian North Division due to ongoing COVID disruption.",
+        'note': "The 2020-21 season was shortened to 56 games with realigned divisions including the all-Canadian North Division due to ongoing COVID disruption",
     },
 }
 
