@@ -53710,10 +53710,10 @@ date_game,time_game,visitor_team_name,visitor_goals,home_team_name,home_goals,ov
 2026-12-03,10:00 PM,Dallas Stars,3,Seattle Kraken,4,,"17,151",2:33,,0,2027
 2026-12-03,7:00 PM,Florida Panthers,2,Toronto Maple Leafs,1,,"18,772",2:26,,0,2027
 2026-12-03,10:00 PM,Utah Mammoth,1,Vegas Golden Knights,6,,"16,312",2:39,,0,2027
-2026-12-04,10:00 PM,Seattle Kraken,,Anaheim Ducks,,,,,,0,2027
-2026-12-04,7:00 PM,San Jose Sharks,,New York Islanders,,,,,,0,2027
-2026-12-04,8:00 PM,Chicago Blackhawks,,St. Louis Blues,,,,,,0,2027
-2026-12-04,9:00 PM,Buffalo Sabres,,Vancouver Canucks,,,,,,0,2027
+2026-12-04,10:00 PM,Seattle Kraken,4,Anaheim Ducks,7,,"16,578",2:31,,0,2027
+2026-12-04,7:00 PM,San Jose Sharks,3,New York Islanders,2,,"17,345",2:33,,0,2027
+2026-12-04,8:00 PM,Chicago Blackhawks,0,St. Louis Blues,3,,"18,096",2:25,,0,2027
+2026-12-04,9:00 PM,Buffalo Sabres,6,Vancouver Canucks,4,,"17,125",2:27,,0,2027
 2026-12-05,1:00 PM,Detroit Red Wings,,Boston Bruins,,,,,,0,2027
 2026-12-05,7:00 PM,Toronto Maple Leafs,,Carolina Hurricanes,,,,,,0,2027
 2026-12-05,3:30 PM,Washington Capitals,,Calgary Flames,,,,,,0,2027
@@ -53874,7 +53874,7 @@ date_game,time_game,visitor_team_name,visitor_goals,home_team_name,home_goals,ov
 2026-12-28,7:00 PM,Nashville Predators,,Florida Panthers,,,,,,0,2027
 2026-12-28,2:00 PM,Vegas Golden Knights,,Minnesota Wild,,,,,,0,2027
 2026-12-28,9:30 PM,Los Angeles Kings,,Vancouver Canucks,,,,,,0,2027
-2026-12-28,7:30 PM,San Jose Sharks,,Winnipeg Jets,,,,,,0,2027
+2026-12-28,7:00 PM,San Jose Sharks,,Winnipeg Jets,,,,,,0,2027
 2026-12-28,7:00 PM,Edmonton Oilers,,Washington Capitals,,,,,,0,2027
 2026-12-29,10:00 PM,Toronto Maple Leafs,,Anaheim Ducks,,,,,,0,2027
 2026-12-29,8:00 PM,San Jose Sharks,,Calgary Flames,,,,,,0,2027
@@ -54040,7 +54040,7 @@ date_game,time_game,visitor_team_name,visitor_goals,home_team_name,home_goals,ov
 2027-01-19,10:00 PM,Seattle Kraken,,Los Angeles Kings,,,,,,0,2027
 2027-01-19,7:00 PM,Dallas Stars,,New Jersey Devils,,,,,,0,2027
 2027-01-19,7:00 PM,Philadelphia Flyers,,New York Rangers,,,,,,0,2027
-2027-01-19,7:00 PM,Minnesota Wild,,Winnipeg Jets,,,,,,0,2027
+2027-01-19,7:30 PM,Minnesota Wild,,Winnipeg Jets,,,,,,0,2027
 2027-01-19,7:00 PM,Montreal Canadiens,,Washington Capitals,,,,,,0,2027
 2027-01-20,7:30 PM,Dallas Stars,,Chicago Blackhawks,,,,,,0,2027
 2027-01-20,9:00 PM,Boston Bruins,,Colorado Avalanche,,,,,,0,2027
