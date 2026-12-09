@@ -53736,16 +53736,16 @@ date_game,time_game,visitor_team_name,visitor_goals,home_team_name,home_goals,ov
 2026-12-07,7:00 PM,New Jersey Devils,9,New York Rangers,2,,"18,006",2:37,,0,2027
 2026-12-07,7:00 PM,Columbus Blue Jackets,3,Tampa Bay Lightning,2,SO,"19,092",2:50,,0,2027
 2026-12-07,9:00 PM,Washington Capitals,4,Vancouver Canucks,2,,"17,889",2:29,,0,2027
-2026-12-08,7:00 PM,New York Rangers,,Carolina Hurricanes,,,,,,0,2027
-2026-12-08,8:00 PM,Nashville Predators,,Calgary Flames,,,,,,0,2027
-2026-12-08,7:00 PM,Boston Bruins,,Florida Panthers,,,,,,0,2027
-2026-12-08,8:00 PM,Edmonton Oilers,,Minnesota Wild,,,,,,0,2027
-2026-12-08,7:00 PM,Vegas Golden Knights,,Montreal Canadiens,,,,,,0,2027
-2026-12-08,7:00 PM,Anaheim Ducks,,Ottawa Senators,,,,,,0,2027
-2026-12-08,7:30 PM,Chicago Blackhawks,,Pittsburgh Penguins,,,,,,0,2027
-2026-12-08,10:00 PM,Seattle Kraken,,San Jose Sharks,,,,,,0,2027
-2026-12-08,8:00 PM,Colorado Avalanche,,St. Louis Blues,,,,,,0,2027
-2026-12-08,7:00 PM,Philadelphia Flyers,,Winnipeg Jets,,,,,,0,2027
+2026-12-08,7:00 PM,New York Rangers,0,Carolina Hurricanes,6,,"18,800",2:41,,0,2027
+2026-12-08,8:00 PM,Nashville Predators,5,Calgary Flames,6,,"16,981",2:34,,0,2027
+2026-12-08,7:00 PM,Boston Bruins,3,Florida Panthers,7,,"19,118",2:39,,0,2027
+2026-12-08,8:00 PM,Edmonton Oilers,5,Minnesota Wild,1,,"18,073",2:26,,0,2027
+2026-12-08,7:00 PM,Vegas Golden Knights,5,Montreal Canadiens,3,,"20,962",2:37,,0,2027
+2026-12-08,7:00 PM,Anaheim Ducks,1,Ottawa Senators,6,,"16,028",2:29,,0,2027
+2026-12-08,7:30 PM,Chicago Blackhawks,3,Pittsburgh Penguins,5,,"15,147",2:23,,0,2027
+2026-12-08,10:00 PM,Seattle Kraken,4,San Jose Sharks,5,OT,"15,660",2:38,,0,2027
+2026-12-08,8:00 PM,Colorado Avalanche,2,St. Louis Blues,5,,"16,508",2:37,,0,2027
+2026-12-08,7:00 PM,Philadelphia Flyers,3,Winnipeg Jets,4,,"12,593",2:20,,0,2027
 2026-12-09,7:30 PM,Toronto Maple Leafs,,Dallas Stars,,,,,,0,2027
 2026-12-09,9:30 PM,San Jose Sharks,,Los Angeles Kings,,,,,,0,2027
 2026-12-09,7:00 PM,Detroit Red Wings,,New Jersey Devils,,,,,,0,2027
@@ -54104,8 +54104,8 @@ date_game,time_game,visitor_team_name,visitor_goals,home_team_name,home_goals,ov
 2027-01-28,7:00 PM,Winnipeg Jets,,Columbus Blue Jackets,,,,,,0,2027
 2027-01-28,8:00 PM,Montreal Canadiens,,Calgary Flames,,,,,,0,2027
 2027-01-28,8:00 PM,Vancouver Canucks,,Dallas Stars,,,,,,0,2027
-2027-01-28,8:00 PM,New Jersey Devils,,Edmonton Oilers,,,,,,0,2027
-2027-01-28,9:00 PM,Seattle Kraken,,Minnesota Wild,,,,,,0,2027
+2027-01-28,9:00 PM,New Jersey Devils,,Edmonton Oilers,,,,,,0,2027
+2027-01-28,8:00 PM,Seattle Kraken,,Minnesota Wild,,,,,,0,2027
 2027-01-28,7:00 PM,Boston Bruins,,Ottawa Senators,,,,,,0,2027
 2027-01-28,7:30 PM,Los Angeles Kings,,Philadelphia Flyers,,,,,,0,2027
 2027-01-28,10:00 PM,Nashville Predators,,San Jose Sharks,,,,,,0,2027
