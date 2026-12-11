@@ -36,8 +36,8 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: sakic_ratings.csv.gz
-          key: sakic-ratings-${{ github.run_id }}
-          restore-keys: sakic-ratings-
+          key: sakic-ratings-mock20-${{ github.run_id }}
+          restore-keys: sakic-ratings-mock20-
 
       - name: Run ratings engine
         run: python sakic.py
@@ -52,7 +52,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: sakic_ratings.csv.gz
-          key: sakic-ratings-${{ github.run_id }}
+          key: sakic-ratings-mock20-${{ github.run_id }}
 
       # title_odds_cache/ holds per-season Monte Carlo results (playoff_sim.py).
       # Each season is fingerprinted by engine code + its games + ratings, so a

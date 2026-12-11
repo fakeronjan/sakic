@@ -37,27 +37,30 @@ N_SIMS = 10_000            # every snapshot, playoffs included (fleet standard s
 CHUNK = 200_000
 
 # (first season, T0, T1, A, h): regulation outcome model, fit per era.
+# Refit 2026-12 for the mock-game ratings (smaller rating gaps): same procedure as the original fit,
+# new value = old value x (refit on new ratings / refit on old ratings). research: goat-face-validity-2026-12/shrink
+# Rating-gap terms (T1, A, OA, PA) x the era's measured change, home terms (h, PH) / it; T0, OB, shares unchanged.
 REG_PARAMS = [
-    (1980, -1.486, -0.064, 0.415, 0.862),
-    (1984, -1.432, -0.108, 0.359, 0.733),
-    (1994, -1.195, -0.130, 0.358, 0.436),
-    (2006, -1.104, -0.098, 0.329, 0.481),
-    (2016, -1.144, -0.136, 0.344, 0.365),
+    (1980, -1.486, -0.078, 0.503, 0.711),
+    (1984, -1.432, -0.134, 0.445, 0.591),
+    (1994, -1.195, -0.165, 0.455, 0.343),
+    (2006, -1.104, -0.124, 0.416, 0.380),
+    (2016, -1.144, -0.174, 0.440, 0.285),
 ]
 # (first season, share of regulation ties settled, OA, OB): overtime.
 OT_PARAMS = [
     (1980, 0.0, 0.0, 0.0),        # no regular-season overtime
-    (1984, 0.329, 0.195, 0.098),  # 5-minute OT; a tie otherwise
-    (1994, 0.329, 0.228, 0.086),
-    (2000, 0.460, 0.228, 0.086),  # 4-on-4 OT (+ loser point)
-    (2006, 1.0, 0.065, 0.017),    # shootout: no ties
-    (2016, 1.0, 0.087, 0.031),    # 3-on-3 OT
+    (1984, 0.329, 0.242, 0.098),  # 5-minute OT; a tie otherwise
+    (1994, 0.329, 0.290, 0.086),
+    (2000, 0.460, 0.290, 0.086),  # 4-on-4 OT (+ loser point)
+    (2006, 1.0, 0.082, 0.017),    # shootout: no ties
+    (2016, 1.0, 0.111, 0.031),    # 3-on-3 OT
 ]
-PA, PH = 0.287, 0.420             # playoff game model
+PA, PH = 0.36, 0.335             # playoff game model (2026-12 refit; was 0.287, 0.420)
 # Rating uncertainty for the rest of the season, by share of the regular
 # season left (per-team SD, goals).
 DRIFT_LEFT = [0.0, 0.52, 0.68, 0.83, 0.96, 1.0]
-DRIFT_SD = [0.0, 0.0, 0.488, 0.983, 1.666, 1.666]
+DRIFT_SD = [0.0, 0.0, 0.32, 0.65, 1.0, 1.0]   # 2026-12 refit (was [0.0, 0.0, 0.488, 0.983, 1.666, 1.666])
 
 BUBBLE_R1 = pd.Timestamp('2020-08-11')   # 2020: first round after the round robin/qualifiers
 _HERE = _os.path.dirname(_os.path.abspath(__file__))
